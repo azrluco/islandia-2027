@@ -1,70 +1,7 @@
 {
-  "dias": [
-    {
-      "id_dia": "D01",
-      "numero_dia": "1",
-      "fecha": "2027-10-01",
-      "dia_semana": "Viernes",
-      "titulo": "Día 1 · Viernes",
-      "tipo_ruta": "Principal",
-      "orden_dia": 1,
-      "descripcion": null,
-      "url_imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz1gYeP_Nu8vJ9rMU8AmqNnRMI-SXDmUkf2JQpFphHbVmAOUrjJO-ig-I&s=10",
-      "visible": true,
-      "icono_dia": "assets/dias/dia1.jpg"
-    }
-  ],
-  "visitas": [
-    {
-      "id_visita": "V001",
-      "id_dia": "D01",
-      "orden_visita": 1,
-      "id_lugar": "L002",
-      "origen": "Aeropuerto",
-      "destino": "Reikiavik",
-      "hora_salida": "19:20",
-      "trayecto_min": 45,
-      "distancia_km": 49,
-      "caminar_min": 0,
-      "hora_llegada": "20:05",
-      "visita_min": 120,
-      "aparcamiento": null,
-      "punto_interes": null,
-      "observaciones": null,
-      "url_mapa_parking": null,
-      "url_imagen_visita": null,
-      "estado": "Pendiente de revisión",
-      "fila_origen": 18,
-      "visitada_inicial": false
-    }
-  ],
+  "dias": [],
+  "visitas": [],
   "lugares": [
-    {
-      "id_lugar": "L001",
-      "nombre": "Aeropuerto",
-      "categoria": "Aeropuerto",
-      "descripcion": "Punto de llegada al país identificado genéricamente como aeropuerto en la ruta original; falta concretar la terminal.",
-      "historia": null,
-      "curiosidades": "Pendiente de identificar si la parada es Keflavík u otro aeropuerto antes de añadir información histórica específica.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": null,
-      "longitud": null,
-      "coordenadas_originales": null,
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": null,
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": true
-    },
     {
       "id_lugar": "L002",
       "nombre": "Reikiavik",
@@ -115,7 +52,7 @@
       "miniatura_lugar": "assets/lugares-mini/L003.jpg",
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L004",
@@ -141,7 +78,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L005",
@@ -167,7 +104,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L006",
@@ -193,7 +130,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L007",
@@ -219,7 +156,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L008",
@@ -245,33 +182,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L009",
-      "nombre": "Breidamyri Farm Apartments",
-      "categoria": "Alojamiento",
-      "descripcion": "Alojamiento denominado Breidamyri Farm Apartments en la ruta. Se conserva como punto logístico, sin atribuirle servicios ni características que no se hayan comprobado.",
-      "historia": null,
-      "curiosidades": "Las condiciones, el número de apartamentos y el equipamiento deben verificarse con la reserva o con el establecimiento.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": 65.737,
-      "longitud": -17.39957,
-      "coordenadas_originales": "65.737, -17.39957",
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": "RUTA original fila 32",
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L010",
@@ -288,7 +199,7 @@
       "longitud": -17.33694,
       "coordenadas_originales": "65.36646, -17.33694",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/destinations/nature/waterfalls",
+      "url_informacion": "https://www.northiceland.is/en/destinations/nature/waterfalls/aldeyjarfoss",
       "fuente_coordenadas": "RUTA original fila 34",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -297,7 +208,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L011",
@@ -314,7 +225,7 @@
       "longitud": -16.80931,
       "coordenadas_originales": "65.64091, -16.80931",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/destinations/nature/scenic-nature",
+      "url_informacion": "https://www.northiceland.is/en/place/namafjall",
       "fuente_coordenadas": "RUTA original fila 36",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -323,7 +234,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L012",
@@ -340,7 +251,7 @@
       "longitud": -16.77416,
       "coordenadas_originales": "65.71307, -16.77416",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/travel-trade/featured-services/diamond-circle",
+      "url_informacion": "https://www.northiceland.is/en/place/viti",
       "fuente_coordenadas": "RUTA original fila 38",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -349,7 +260,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L013",
@@ -366,7 +277,7 @@
       "longitud": -16.84752,
       "coordenadas_originales": "65.63089, -16.84752",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/destinations/ring-road-sights",
+      "url_informacion": "https://www.earthlagoon.is/",
       "fuente_coordenadas": "RUTA original fila 40",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -375,7 +286,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L014",
@@ -392,7 +303,7 @@
       "longitud": -16.94517,
       "coordenadas_originales": "65.5694, -16.94517",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/travel-trade/featured-services/diamond-circle",
+      "url_informacion": "https://www.northiceland.is/en/destinations/towns/myvatn",
       "fuente_coordenadas": "RUTA original fila 42",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -401,7 +312,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L015",
@@ -418,7 +329,7 @@
       "longitud": -16.40023,
       "coordenadas_originales": "65.8115, -16.40023",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/destinations/nature/waterfalls",
+      "url_informacion": "https://www.northiceland.is/en/destinations/nature/waterfalls/dettifoss-waterfall",
       "fuente_coordenadas": "RUTA original fila 56",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -427,7 +338,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L016",
@@ -444,7 +355,7 @@
       "longitud": -16.40023,
       "coordenadas_originales": "65.8115, -16.40023",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/destinations/nature/waterfalls",
+      "url_informacion": "https://www.northiceland.is/en/destinations/nature/waterfalls/selfoss-waterfall",
       "fuente_coordenadas": "RUTA original fila 58",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -453,7 +364,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L017",
@@ -479,7 +390,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L018",
@@ -496,7 +407,7 @@
       "longitud": -14.01011,
       "coordenadas_originales": "65.25984, -14.01011",
       "url_google_maps": null,
-      "url_informacion": "https://www.visiticeland.com/article/the-fjord-way-east/",
+      "url_informacion": "https://www.islandia.com/seydisfjordur",
       "fuente_coordenadas": "RUTA original fila 62",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -505,33 +416,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L019",
-      "nombre": "Eiðar - Apartments",
-      "categoria": "Alojamiento",
-      "descripcion": "Eiðar - Apartments figura como alojamiento en la ruta original, en el entorno de Egilsstaðir y los fiordos orientales.",
-      "historia": null,
-      "curiosidades": "La distribución, servicios, normas y capacidad deben comprobarse en la confirmación del establecimiento.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": 65.37508,
-      "longitud": -14.35106,
-      "coordenadas_originales": "65.37508, -14.35106",
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": "RUTA original fila 64",
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L020",
@@ -548,7 +433,7 @@
       "longitud": -14.96985,
       "coordenadas_originales": "64.2464, -14.96985",
       "url_google_maps": null,
-      "url_informacion": "https://www.visiticeland.com/article/black-beaches-iceland/",
+      "url_informacion": "https://www.traveler.es/naturaleza/articulos/stokksnes-playa-islandia-como-llegar/15091",
       "fuente_coordenadas": "RUTA original fila 66",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -557,7 +442,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L021",
@@ -583,7 +468,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L022",
@@ -609,7 +494,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L023",
@@ -626,7 +511,7 @@
       "longitud": -16.7069,
       "coordenadas_originales": "63.90695, -16.7069",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://www.religionenlibertad.com/mundo/151214/la-iglesia-con-el-techo-de-hierba-la-ultima-construida-con_35909.html",
       "fuente_coordenadas": "RUTA original fila 72",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -635,7 +520,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L024",
@@ -647,12 +532,12 @@
       "consejos": null,
       "que_ver": null,
       "tiempo_recomendado_min": null,
-      "url_foto_principal": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM1SKfMS9Kuevdn8d6kEnKjwsKLib4CmqOzq9_40d8lg&s=10",
+      "url_foto_principal": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934145779.jpg?k=0952204d11e59e8d2539cf197a6577d653dbc2586a97394db79513de4dd01ca1&o=",
       "latitud": 63.99998,
       "longitud": -16.89341,
       "coordenadas_originales": "63.99998, -16.89341",
       "url_google_maps": null,
-      "url_informacion": "https://www.vatnajokulsthjodgardur.is/en/melting-glaciers/glaciology",
+      "url_informacion": null,
       "fuente_coordenadas": "RUTA original fila 74",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -661,33 +546,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L025",
-      "nombre": "Selfell Guesthouse",
-      "categoria": "Alojamiento",
-      "descripcion": "Selfell Guesthouse está identificado como alojamiento del itinerario en el sur de Islandia.",
-      "historia": null,
-      "curiosidades": "Se recomienda confirmar directamente la dirección, habitaciones, acceso y hora de registro; esos detalles no constan contrastados en la ficha.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": 63.94548,
-      "longitud": -17.68552,
-      "coordenadas_originales": "63.94548, -17.68552",
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": "RUTA original fila 76",
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L026",
@@ -713,7 +572,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L027",
@@ -730,7 +589,7 @@
       "longitud": -17.47871,
       "coordenadas_originales": "63.95617, -17.47871",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://www.funiceland.is/es/naturaleza/montanas/lomagnupur/",
       "fuente_coordenadas": "RUTA original fila 80",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -739,7 +598,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L028",
@@ -756,7 +615,7 @@
       "longitud": -17.83937,
       "coordenadas_originales": "63.85252, -17.83937",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://guidetoiceland.is/travel-iceland/drive/fossalar",
       "fuente_coordenadas": "RUTA original fila 82",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -765,7 +624,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L029",
@@ -791,7 +650,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L030",
@@ -808,7 +667,7 @@
       "longitud": -18.0613,
       "coordenadas_originales": "63.79975, -18.0613",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://guidetoiceland.is/travel-iceland/drive/stjornarfoss-waterfall",
       "fuente_coordenadas": "RUTA original fila 86",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -817,7 +676,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L031",
@@ -834,7 +693,7 @@
       "longitud": -18.17181,
       "coordenadas_originales": "63.77127, -18.17181",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/travel-info/newsblog/icelandair-stopover-south-iceland-itinerary",
+      "url_informacion": "https://guidetoiceland.is/connect-with-locals/regina/the-picturesque-fjadrargljufur-canyon-in-south-iceland",
       "fuente_coordenadas": "RUTA original fila 88",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -843,7 +702,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L032",
@@ -860,7 +719,7 @@
       "longitud": -18.76455,
       "coordenadas_originales": "63.41697, -18.76455",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/nature/geopark",
+      "url_informacion": "https://guidetoiceland.is/travel-iceland/drive/yoda-cave",
       "fuente_coordenadas": "RUTA original fila 90",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -869,7 +728,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L033",
@@ -886,7 +745,7 @@
       "longitud": -19.00302,
       "coordenadas_originales": "63.42044, -19.00302",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://guidetoiceland.is/travel-iceland/drive/vik-i-myrdal-church",
       "fuente_coordenadas": "RUTA original fila 92",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -895,33 +754,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L034",
-      "nombre": "The Barn",
-      "categoria": "Alojamiento",
-      "descripcion": "The Barn figura como alojamiento en la zona de Vík en el itinerario.",
-      "historia": null,
-      "curiosidades": "Comprobar la tipología exacta reservada, normas de ocupación y distribución antes de incluir nombres de viajeros.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": 63.43591,
-      "longitud": -19.06398,
-      "coordenadas_originales": "63.43591, -19.06398",
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": "RUTA original fila 94",
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L035",
@@ -947,7 +780,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L036",
@@ -973,7 +806,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L037",
@@ -990,7 +823,7 @@
       "longitud": -19.49,
       "coordenadas_originales": "63.52513, -19.49",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://guidetoiceland.is/travel-iceland/drive/kvernufoss-falls",
       "fuente_coordenadas": "RUTA original fila 100",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -999,7 +832,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L038",
@@ -1016,7 +849,7 @@
       "longitud": -19.51137,
       "coordenadas_originales": "63.53205, -19.51137",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/nature/national-parks-and-nature-reserves/nature-reserves",
+      "url_informacion": "https://guidetoiceland.is/es/viaja-islandia/conduce/skogafoss",
       "fuente_coordenadas": "RUTA original fila 102",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -1025,7 +858,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L039",
@@ -1042,7 +875,7 @@
       "longitud": -19.98856,
       "coordenadas_originales": "63.61562, -19.98856",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://guidetoiceland.is/es/viaja-islandia/conduce/seljalandsfoss",
       "fuente_coordenadas": "RUTA original fila 104",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -1051,7 +884,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L040",
@@ -1068,7 +901,7 @@
       "longitud": -20.11994,
       "coordenadas_originales": "64.32707, -20.11994",
       "url_google_maps": null,
-      "url_informacion": "https://www.northiceland.is/en/travel-trade/featured-services/diamond-circle",
+      "url_informacion": "https://guidetoiceland.is/es/viaja-islandia/conduce/gullfoss",
       "fuente_coordenadas": "RUTA original fila 106",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -1077,7 +910,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L041",
@@ -1094,7 +927,7 @@
       "longitud": -20.29759,
       "coordenadas_originales": "64.31328, -20.29759",
       "url_google_maps": null,
-      "url_informacion": "https://www.visiticeland.com/article/out-of-this-world-experiences-in-iceland/",
+      "url_informacion": "https://guidetoiceland.is/es/viaja-islandia/conduce/geysir",
       "fuente_coordenadas": "RUTA original fila 108",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -1103,33 +936,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L042",
-      "nombre": "Miðdalskot cottages",
-      "categoria": "Alojamiento",
-      "descripcion": "Miðdalskot cottages aparece como alojamiento de la ruta en el área del Círculo Dorado.",
-      "historia": null,
-      "curiosidades": "Confirmar el número de casas, plazas, instrucciones de entrada y distribución exacta con la reserva; no se han verificado esos datos.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": 64.24069,
-      "longitud": -20.64606,
-      "coordenadas_originales": "64.24069, -20.64606",
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": "RUTA original fila 110",
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L043",
@@ -1146,7 +953,7 @@
       "longitud": -18.76455,
       "coordenadas_originales": "63.41697, -18.76455",
       "url_google_maps": null,
-      "url_informacion": "https://www.south.is/en/destinations/travel-routes/the-south-coast",
+      "url_informacion": "https://guidetoiceland.is/es/viaja-islandia/conduce/bruarfoss-waterfall",
       "fuente_coordenadas": "RUTA original fila 112",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -1155,7 +962,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L044",
@@ -1181,7 +988,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L045",
@@ -1207,7 +1014,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L046",
@@ -1233,7 +1040,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     },
     {
       "id_lugar": "L047",
@@ -1250,7 +1057,7 @@
       "longitud": -22.70442,
       "coordenadas_originales": "63.81576, -22.70442",
       "url_google_maps": null,
-      "url_informacion": "https://www.visitreykjanes.is/en/destinations/nature/geosites",
+      "url_informacion": "https://www.visitreykjanes.is/en/place/reykjanes-lighthouse",
       "fuente_coordenadas": "RUTA original fila 120",
       "estado_ficha": "Pendiente de revisar",
       "estado_fuente": "Fuente turística/institucional consultada",
@@ -1259,59 +1066,7 @@
       "miniatura_lugar": null,
       "ocultar_google_maps": false,
       "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L048",
-      "nombre": "Hotel Boli Keflavik",
-      "categoria": "Alojamiento",
-      "descripcion": "Hotel Boli Keflavik se conserva como alojamiento señalado en la ruta, en el área de Njarðvík/Keflavík.",
-      "historia": null,
-      "curiosidades": "Pendiente de contrastar habitaciones, servicios, datos de contacto y condiciones concretas de la reserva antes de publicarlos en la app.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": 63.98478,
-      "longitud": -22.55401,
-      "coordenadas_originales": "63.98478, -22.55401",
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": "RUTA original fila 122",
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
-    },
-    {
-      "id_lugar": "L049",
-      "nombre": "🛫",
-      "categoria": "Aeropuerto",
-      "descripcion": "Marcador de salida aérea representado con un avión en la ruta original. El aeropuerto concreto y la terminal no se identifican en esta fila.",
-      "historia": null,
-      "curiosidades": "Completar aerolínea, aeropuerto y terminal cuando se disponga de la reserva; no deben deducirse del símbolo.",
-      "consejos": null,
-      "que_ver": null,
-      "tiempo_recomendado_min": null,
-      "url_foto_principal": null,
-      "latitud": null,
-      "longitud": null,
-      "coordenadas_originales": null,
-      "url_google_maps": null,
-      "url_informacion": null,
-      "fuente_coordenadas": null,
-      "estado_ficha": "Pendiente de revisar",
-      "estado_fuente": "Identificación pendiente / ficha logística",
-      "fecha_revision": "2026-11-21",
-      "notas_verificacion": "Alojamiento o marcador genérico: confirmar detalles con reserva",
-      "miniatura_lugar": null,
-      "ocultar_google_maps": false,
-      "ocultar_coordenadas": false,
-      "visible": false
+      "visible": true
     }
   ],
   "alojamientos": [],
@@ -1324,11 +1079,19 @@
       "html": "publicaciones/ReglaTresCapas/ReglaTresCapas.html",
       "categoria": "Equipaje",
       "resumen": "Que ropa llevar a Islandia"
+    },
+    {
+      "id": "PUB013",
+      "imagen": "publicaciones/TierraHieloFuego/erupcion.png",
+      "titulo": "Tierra de Hielo y Fuego",
+      "html": "publicaciones/TierraHieloFuego/Tierra_de_Hielo_y_Fuego.html",
+      "categoria": "Naturaleza",
+      "resumen": "Tierra de Hielo y Fuego"
     }
   ],
   "control_contenidos": {
     "dias": {
-      "visible": true,
+      "visible": false,
       "titulo": "Disponible Próximamente",
       "mensaje": "La ruta detallada por días de viaje estará disponible próximamente."
     },
