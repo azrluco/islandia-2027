@@ -1,0 +1,16 @@
+ISLANDIA 2027 - PWA, VERSION INICIAL
+
+1. Abre https://dash.cloudflare.com/ y crea cuenta gratuita.
+2. Ve a Workers & Pages > Create application > Pages > Direct Upload.
+3. Sube el archivo ZIP que acompaña esta guía (o esta carpeta entera).
+4. Elige un nombre libre para la web y pulsa Deploy.
+5. Abre la dirección https://tu-nombre.pages.dev y compártela por QR.
+
+Los datos proceden de Plantilla_Glide_Islandia_2027_Descripciones_Contrastadas.xlsx.
+La ruta es un EJEMPLO: revisa lugares, fechas, horarios y coordenadas antes del viaje.
+Las fotografías de la plantilla no estaban cargadas: se mostrará una tarjeta de fotografía pendiente.
+No publiques información privada de viajeros en un sitio público.
+
+ACTUALIZACIONES: Los contenidos están en datos.json. Para modificar desde Excel sin escribir código, facilita la versión actualizada del archivo y genera un nuevo ZIP con el mismo diseño; luego sube el ZIP como nuevo despliegue al MISMO proyecto de Cloudflare Pages. El enlace y QR no cambian.
+
+FUNCIONAMIENTO SIN INTERNET: el shell y los datos JSON se guardan en caché tras una carga completa. Las imágenes externas y Google Maps requieren conectividad, y la caché no equivale a garantía de disponibilidad offline.
