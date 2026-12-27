@@ -57,4 +57,26 @@ function render(){if(!db)return;const content=!controlVisible(route.tab)?seccion
  document.querySelectorAll('[data-visit-check]').forEach(el=>el.onchange=()=>{const v=db.visitas.find(x=>String(x.id_visita)===el.dataset.visitCheck);if(v){marcar(v,el.checked);render()}});
  document.querySelectorAll('[data-visit-place]').forEach(el=>el.onclick=()=>{route.place=el.dataset.visitPlace;render();window.scrollTo(0,0)});
 document.querySelectorAll('[data-go-open]').forEach(el=>el.onclick=()=>{route={tab:controlVisible('lugares')?'lugares':controlVisible('publicaciones')?'publicaciones':controlVisible('dias')?'dias':controlVisible('alojamientos')?'alojamientos':route.tab,day:null,place:null,lodging:null};render();window.scrollTo(0,0)});document.querySelectorAll('[data-tab]').forEach(el=>el.onclick=()=>{route={tab:el.dataset.tab,day:null,place:null,lodging:null};render();window.scrollTo(0,0)});document.querySelectorAll('[data-day]').forEach(el=>el.onclick=()=>{route.tab='dias';route.day=el.dataset.day;route.place=null;render();window.scrollTo(0,0)});document.querySelectorAll('[data-place]').forEach(el=>el.onclick=()=>{route.place=el.dataset.place;render();window.scrollTo(0,0)});document.querySelectorAll('[data-lodging]').forEach(el=>el.onclick=()=>{route.lodging=el.dataset.lodging;render();window.scrollTo(0,0)});document.querySelectorAll('[data-go]').forEach(el=>el.onclick=()=>{if(el.dataset.go==='day')route.place=null;else if(el.dataset.go==='places'){route.place=null;route.day=null;route.tab='lugares'}else if(el.dataset.go==='lodgings')route.lodging=null;else{route.place=null;route.day=null};render();window.scrollTo(0,0)});const input=document.getElementById('search');if(input)input.oninput=()=>{const t=input.value.toLowerCase();document.querySelectorAll('#place-list [data-place]').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(t)?'':'none')};history.replaceState(null,'','#'+(route.place||route.lodging||route.day||route.tab))}
-fetch('./datos.json?v=6',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('datos.json devolvió HTTP '+r.status);return r.json()}).then(x=>{db=x;render()}).catch(e=>{window.__mostrarError('No se pudieron cargar los datos: '+(e?.message||e));});
+fetch('./datos.json?v=2e3e73d1a0d6',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('datos.json devolvió HTTP '+r.status);return r.json()}).then(x=>{db=x;render()}).catch(e=>{window.__mostrarError('No se pudieron cargar los datos: '+(e?.message||e));});
+;(() => {
+  'use strict';
+  const titulos = new Set(["Regla de las 3 capas", "Tierra de Hielo y Fuego"].map(s => String(s).replace(/\s+/g, ' ').trim()));
+  if (!titulos.size) return;
+  const selector = 'h1,h2,h3,h4,h5,h6,a,span,strong,div,p';
+  const aplicar = () => {
+    if (!document.body) return;
+    document.body.querySelectorAll(selector).forEach(el => {
+      const texto = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      if (!titulos.has(texto)) return;
+      // Preferir el nodo mas interior, evitando pintar contenedores completos.
+      if (Array.from(el.children).some(h => titulos.has((h.textContent || '').replace(/\s+/g, ' ').trim()))) return;
+      el.classList.add('titulo-publicacion-naranja');
+    });
+  };
+  const iniciar = () => {
+    aplicar();
+    new MutationObserver(aplicar).observe(document.body, {subtree:true, childList:true, characterData:true});
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, {once:true});
+  else iniciar();
+})();
